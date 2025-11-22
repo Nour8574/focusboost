@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Menu principal FocusBoost -->
+    <menuitem id="menu_focusboost_root"
+              name="FocusBoost"
+              sequence="1" />
+</odoo>

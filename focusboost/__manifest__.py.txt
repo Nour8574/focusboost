@@ -1,0 +1,13 @@
+{
+    'name': 'FocusBoost',
+    'version': '1.0',
+    'summary': 'Application de gestion des tâches et productivité',
+    'author': 'Nour',
+    'category': 'Productivity',
+    'depends': ['base', 'web'],
+    'data': [
+        'views/menus.xml',
+    ],
+    'installable': True,
+    'application': True,
+}
